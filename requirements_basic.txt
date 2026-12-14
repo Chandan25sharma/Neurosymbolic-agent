@@ -18,7 +18,7 @@ matplotlib==3.8.0
 sqlalchemy==2.0.34
 
 # Testing
-pytest==7.4.3
+pytest==9.0.3
 
 # Development
 python-dotenv==1.0.0
