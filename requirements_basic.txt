@@ -21,4 +21,4 @@ sqlalchemy==2.0.34
 pytest==7.4.3
 
 # Development
-python-dotenv==1.0.0
+python-dotenv==1.2.2
